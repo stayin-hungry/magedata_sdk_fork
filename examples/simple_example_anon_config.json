@@ -1,0 +1,37 @@
+{
+    "standard_columns": [
+        {
+            "column_name": "email",
+            "dc_types": [ "Email Addresses" ],
+            "mapping_type": "simple"
+
+        },
+        {
+            "column_name": "name",
+            "dc_types": [ "Full Name" ],
+            "mapping_type": "simple"
+        },
+        {
+            "column_name": "comment",
+            "dc_types": [ "National Identifier" ],
+            "mapping_type": "descriptive"
+        }
+    ],
+    "json_columns": [
+    {    
+        "column_name": "user_profile",
+        "field_mappings": [
+            {
+                "json_path": "$.alternate_name",
+                "mapping_type": "simple",
+                "dc_types": [ "Full Name" ]
+            },
+            {
+                "json_path": "$.contact_info",
+                "mapping_type": "descriptive",
+                "dc_types": [ "Full Name", "Phone", "City" ]
+            }
+        ]
+    }
+    ]
+}

@@ -1,0 +1,7 @@
+{
+    "base_url": "http://magedata.mycompany.com",  
+    "anon_api_port": 8081,
+    "analyze_api_port": 8082,
+    "anonymize_api_port": 8083,
+    "api_key": "Xserio8w509234ksjdhfkjsdkj,sndnfk"
+}
